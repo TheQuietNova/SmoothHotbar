@@ -7,7 +7,7 @@ Client-side only. Safe on multiplayer servers and in modpacks.
 ## Features
 
 - Smooth exponential slide of the 24x22 selection frame.
-- Ring wrap-around only for true edge-to-edge moves: slot 0 -> 9 slides left out of the hotbar and re-enters from the right; slot 9 -> 0 does the reverse. Other moves slide directly between slots.
+- Ring wrap-around only for true edge-to-edge moves: slot 1 -> slot 9 slides left out of the hotbar and re-enters from the right; slot 9 -> slot 1 does the reverse (internal slot indices 0 <-> 8). Other moves slide directly between slots.
 - Fast-scroll adaptation: estimates your scroll speed and shortens the animation time constant so the frame keeps up even when rolling quickly.
 - Snap-to-device-pixel rendering + scissor clipping on wrap-around: crisp frame, no shimmering or tearing.
 - Instant vanilla draw when at rest, so there is zero visual difference from vanilla when not scrolling.

@@ -6,7 +6,7 @@ cd "$(dirname "$0")"
 
 JAVA="${JAVA_HOME:+$JAVA_HOME/bin/}javac"
 JAR="${JAVA_HOME:+$JAVA_HOME/bin/}jar"
-VERSION="${VERSION:-0.2.4}"
+VERSION="${VERSION:-0.2.5}"
 
 if [ -f build/cp.txt ]; then
     CP="$(cat build/cp.txt)"

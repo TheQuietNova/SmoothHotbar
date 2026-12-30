@@ -4,6 +4,8 @@ Makes the hotbar selection frame slide smoothly between slots when you scroll th
 
 Client-side only. Safe on multiplayer servers and in modpacks.
 
+> This is the **Minecraft 1.7.10 (Forge)** edition. It is unrelated to same-named mods for 1.20+/Fabric (which animate a different kind of hotbar) and to "Smooth Hotbar" resource packs. The mod name displayed in the Forge Mods list is **Smooth Hotbar (1.7.10)**.
+
 ## Features
 
 - Smooth exponential slide of the 24x22 selection frame.
@@ -22,7 +24,7 @@ Client-side only. Safe on multiplayer servers and in modpacks.
 
 ## Installation
 
-Drop `smoothhotbar-0.2.4-1.7.10.jar` into `mods/`. No server-side installation is needed.
+Drop `smoothhotbar-0.2.5-1.7.10.jar` into `mods/`. No server-side installation is needed.
 
 ## Configuration
 

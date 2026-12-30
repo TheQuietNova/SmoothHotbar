@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.5-1.7.10
+
+- Display name is now **Smooth Hotbar (1.7.10)** in the Forge Mods list and `mcmod.info`, to tell it apart from same-named mods for other Minecraft versions. No gameplay or behavior change.
+
 ## 0.2.4-1.7.10
 
 - Default key binding removed: no key is bound to the settings screen out of the box. The Mods-list config button remains available, and a key can still be bound manually under Options -> Controls -> Smooth Hotbar.

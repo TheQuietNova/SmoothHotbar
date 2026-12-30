@@ -40,6 +40,22 @@ You can also edit `config/smoothhotbar.cfg` by hand:
 
 Changes made in the GUI take effect immediately and are saved to `config/smoothhotbar.cfg`.
 
+## AI disclosure
+
+This project was built with generative AI assistance, and says so up front:
+
+- **Code, documentation and build scripts** were written with the help of an AI coding assistant (DeepSeek model via WorkBuddy). The assistant authored the Java source, mixin config and build script from the author's requirements.
+- **Human contribution:** the mod idea, feature requirements and design decisions (sliding selection frame, wrap-around only on edge-to-edge moves, fast-scroll adaptation, default-unbound key, display name), hands-on testing on a real Minecraft 1.7.10 / GTNH 2.8.4 client, bug reports and all release decisions. The author reviewed the behaviour of every released build and takes responsibility for it.
+- **No AI-generated art:** the mod ships no textures, models, icons or sounds, and this repository and its release page use no AI-generated images.
+- **No telemetry, no network access.**
+
+## Credits and references
+
+- Uses the public Forge 1.7.10 APIs (`GuiIngameForge`, `IModGuiFactory`, `KeyBinding`) and the UniMixins / GTNHMixins API (`IEarlyMixinLoader`). None of these libraries are bundled; only this mod's own classes are shipped.
+- During development, decompiled Minecraft/Forge classes (`GuiIngame`, `GuiIngameForge`, `GuiScreen`, `KeyBinding`, `ScaledResolution`, ...) were read to learn the vanilla hotbar drawing code and SRG method names, and Angelica's mixin classes were read to confirm that this mod does not clash with its HUD caching. No code from Minecraft, Forge, Angelica or any other mod was copied into this project.
+- Feature inspiration: the general idea of animating the hotbar selection comes from "smooth scrolling" style mods for other Minecraft versions. No code from those projects was used.
+- The `dev.shwg` package prefix is a leftover from an earlier local prototype of the author and does not indicate affiliation with any other project or author.
+
 ## Changelog
 
 See [CHANGELOG.md](CHANGELOG.md).

@@ -1,4 +1,4 @@
-package dev.shwg.smoothhotbar;
+package io.github.thequietnova.smoothhotbar;
 
 import java.io.File;
 
@@ -7,7 +7,7 @@ import cpw.mods.fml.common.Mod;
 import cpw.mods.fml.common.event.FMLInitializationEvent;
 import cpw.mods.fml.common.event.FMLPreInitializationEvent;
 
-@Mod(modid = "smoothhotbar", name = "Smooth Hotbar (1.7.10)", version = "0.2.5-1.7.10", guiFactory = "dev.shwg.smoothhotbar.ConfigGuiFactory", acceptableRemoteVersions = "*")
+@Mod(modid = "smoothhotbar", name = "Smooth Hotbar (1.7.10)", version = "0.2.6-1.7.10", guiFactory = "io.github.thequietnova.smoothhotbar.ConfigGuiFactory", acceptableRemoteVersions = "*")
 public class SmoothHotbarMod {
 
     @Mod.EventHandler

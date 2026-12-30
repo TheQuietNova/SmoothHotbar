@@ -1,4 +1,4 @@
-package dev.shwg.smoothhotbar;
+package io.github.thequietnova.smoothhotbar;
 
 import java.util.Arrays;
 

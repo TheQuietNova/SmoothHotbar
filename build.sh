@@ -6,7 +6,7 @@ cd "$(dirname "$0")"
 
 JAVA="${JAVA_HOME:+$JAVA_HOME/bin/}javac"
 JAR="${JAVA_HOME:+$JAVA_HOME/bin/}jar"
-VERSION="${VERSION:-0.2.5}"
+VERSION="${VERSION:-0.2.6}"
 
 if [ -f build/cp.txt ]; then
     CP="$(cat build/cp.txt)"
@@ -23,8 +23,8 @@ rm -rf build/classes
 mkdir -p build/classes
 "$JAVA" --release 8 -encoding UTF-8 -proc:none -nowarn -cp "$CP" -d build/classes \
     $(find src/main/java -name '*.java' ! -name 'ConfigGuiFactory.java')
-mkdir -p build/classes/dev/shwg/smoothhotbar
-cp lib/ConfigGuiFactory.class build/classes/dev/shwg/smoothhotbar/
+mkdir -p build/classes/io/github/thequietnova/smoothhotbar
+cp lib/ConfigGuiFactory.class build/classes/io/github/thequietnova/smoothhotbar/
 cp -r src/main/resources/* build/classes/
 cp LICENSE build/classes/
 "$JAR" cfm "smoothhotbar-${VERSION}-1.7.10.jar" build/MANIFEST.MF -C build/classes .

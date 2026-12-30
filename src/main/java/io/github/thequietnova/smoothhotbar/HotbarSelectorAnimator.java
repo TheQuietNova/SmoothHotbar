@@ -1,4 +1,4 @@
-package dev.shwg.smoothhotbar;
+package io.github.thequietnova.smoothhotbar;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Gui;

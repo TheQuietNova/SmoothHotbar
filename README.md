@@ -24,7 +24,7 @@ Client-side only. Safe on multiplayer servers and in modpacks.
 
 ## Installation
 
-Drop `smoothhotbar-0.2.5-1.7.10.jar` into `mods/`. No server-side installation is needed.
+Drop `smoothhotbar-0.2.6-1.7.10.jar` into `mods/`. No server-side installation is needed.
 
 ## Configuration
 
@@ -54,7 +54,7 @@ This project was built with generative AI assistance, and says so up front:
 - Uses the public Forge 1.7.10 APIs (`GuiIngameForge`, `IModGuiFactory`, `KeyBinding`) and the UniMixins / GTNHMixins API (`IEarlyMixinLoader`). None of these libraries are bundled; only this mod's own classes are shipped.
 - During development, decompiled Minecraft/Forge classes (`GuiIngame`, `GuiIngameForge`, `GuiScreen`, `KeyBinding`, `ScaledResolution`, ...) were read to learn the vanilla hotbar drawing code and SRG method names, and Angelica's mixin classes were read to confirm that this mod does not clash with its HUD caching. No code from Minecraft, Forge, Angelica or any other mod was copied into this project.
 - Feature inspiration: the general idea of animating the hotbar selection comes from "smooth scrolling" style mods for other Minecraft versions. No code from those projects was used.
-- The `dev.shwg` package prefix is a leftover from an earlier local prototype of the author and does not indicate affiliation with any other project or author.
+- Java package: `io.github.thequietnova.smoothhotbar`.
 
 ## Changelog
 
@@ -68,7 +68,7 @@ The project is plain Java 8 with no Gradle wrapper. Set up a classpath containin
 ./build.sh
 ```
 
-`lib/ConfigGuiFactory.class` is a prebuilt class file for the Forge mod-list settings button. It is shipped prebuilt because Forge 1.7.10's `IModGuiFactory` uses deobfuscated `GuiScreen` names while the SRG compile classpath uses `bdw`; `src/main/java/dev/shwg/smoothhotbar/ConfigGuiFactory.java` documents the intended source.
+`lib/ConfigGuiFactory.class` is a prebuilt class file for the Forge mod-list settings button. It is shipped prebuilt because Forge 1.7.10's `IModGuiFactory` uses deobfuscated `GuiScreen` names while the SRG compile classpath uses `bdw`; `src/main/java/io/github/thequietnova/smoothhotbar/ConfigGuiFactory.java` documents the intended source.
 
 ## License
 

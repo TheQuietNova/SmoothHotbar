@@ -1,4 +1,4 @@
-package dev.shwg.smoothhotbar.core;
+package io.github.thequietnova.smoothhotbar.core;
 
 import java.util.Collections;
 import java.util.List;
@@ -10,7 +10,7 @@ import cpw.mods.fml.relauncher.IFMLLoadingPlugin;
 import com.gtnewhorizon.gtnhmixins.IEarlyMixinLoader;
 
 @IFMLLoadingPlugin.MCVersion("1.7.10")
-@IFMLLoadingPlugin.TransformerExclusions({"dev.shwg.smoothhotbar.core"})
+@IFMLLoadingPlugin.TransformerExclusions({"io.github.thequietnova.smoothhotbar.core"})
 public class SmoothHotbarCore implements IFMLLoadingPlugin, IEarlyMixinLoader {
 
     @Override

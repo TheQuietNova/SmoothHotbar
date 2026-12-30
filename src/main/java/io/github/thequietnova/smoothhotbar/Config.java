@@ -1,4 +1,4 @@
-package dev.shwg.smoothhotbar;
+package io.github.thequietnova.smoothhotbar;
 
 import java.io.File;
 import java.io.FileInputStream;

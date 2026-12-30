@@ -1,4 +1,4 @@
-package dev.shwg.smoothhotbar.mixins;
+package io.github.thequietnova.smoothhotbar.mixins;
 
 import net.minecraftforge.client.GuiIngameForge;
 
@@ -6,7 +6,7 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
-import dev.shwg.smoothhotbar.HotbarSelectorAnimator;
+import io.github.thequietnova.smoothhotbar.HotbarSelectorAnimator;
 
 /**
  * Replaces the hotbar selection-frame draw inside GuiIngameForge.renderHotbar with an animated version.

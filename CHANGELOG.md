@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.6-1.7.10
+
+- Internal Java package renamed from `dev.shwg.smoothhotbar` to `io.github.thequietnova.smoothhotbar` (the old prefix belonged to another author's namespace). No gameplay, configuration or compatibility change; existing `config/smoothhotbar.cfg` files keep working.
+- README: added AI disclosure and credits/references sections.
+
 ## 0.2.5-1.7.10
 
 - Display name is now **Smooth Hotbar (1.7.10)** in the Forge Mods list and `mcmod.info`, to tell it apart from same-named mods for other Minecraft versions. No gameplay or behavior change.

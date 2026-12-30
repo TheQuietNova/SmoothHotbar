@@ -5,7 +5,7 @@
       "modid": "smoothhotbar",
       "name": "Smooth Hotbar (1.7.10)",
       "description": "Slides the hotbar selection frame smoothly between slots when scrolling or using number keys, with edge wrap-around and fast-scroll adaptation. Client side only; requires UniMixins. Selection logic stays vanilla.",
-      "version": "0.2.5-1.7.10",
+      "version": "0.2.6-1.7.10",
       "mcversion": "1.7.10",
       "url": "",
       "updateUrl": "",
